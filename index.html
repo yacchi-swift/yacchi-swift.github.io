@@ -1,7 +1,82 @@
-<html>
-  <head>Contact Page</head>
-  <body>
-    <div>Yacchi.com</div>
-    <div>Admin email: admin@yacchi.com</div>
-  </body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>App Support — Yacchi</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; padding:0; background:#f7f7fb; color:#111; }
+    header { background: linear-gradient(90deg,#3b82f6,#6366f1); color:#fff; padding:28px 18px; text-align:center; }
+    .container { max-width:920px; margin:28px auto; padding:0 18px; }
+    .card { background:#fff; border-radius:12px; box-shadow:0 6px 22px rgba(16,24,40,0.06); padding:20px; margin-bottom:18px; }
+    h1 { margin:0 0 6px 0; font-size:1.6rem; }
+    p.lead { margin:0; opacity:0.95; }
+    a.button { display:inline-block; margin-top:10px; padding:10px 14px; border-radius:10px; text-decoration:none; background:#111827; color:#fff; }
+    dl { margin:0; }
+    dt { font-weight:700; margin-top:14px; }
+    dd { margin:6px 0 0 0; color:#374151; }
+    footer { text-align:center; font-size:0.9rem; color:#6b7280; margin:28px 0 60px; }
+    @media (max-width:520px){ header{padding:20px} .container{margin:18px auto} h1{font-size:1.25rem} }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Support for My App</h1>
+    <p class="lead">Need help? You're in the right place.</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>Contact</h2>
+      <p>If you need help, please email us at <a href="mailto:admin@yacchi.com">admin@yacchi.com</a>. We aim to respond within a few business days.</p>
+      <a class="button" href="mailto:admin@yacchi.com">Email support</a>
+    </div>
+
+    <div class="card">
+      <h2>Frequently Asked Questions</h2>
+      <dl>
+        <dt>Q: Where can I find the privacy policy?</dt>
+        <dd>A: Our privacy policy is available <a href="/privacy.html">here</a>. (Or put your full URL.)</dd>
+
+        <dt>Q: The app crashes or won’t open — what should I do?</dt>
+        <dd>A:
+          <ol>
+            <li>Make sure you are running the latest version from the App Store.</li>
+            <li>Restart the device and try again.</li>
+            <li>If problem persists, email us at <a href="mailto:admin@yacchi.com">admin@yacchi.com</a> with:
+              <ul>
+                <li>App version (Settings → About or App Store page)</li>
+                <li>iOS version (Settings → General → About)</li>
+                <li>Steps to reproduce and any screenshots</li>
+              </ul>
+            </li>
+          </ol>
+        </dd>
+
+        <dt>Q: How do I request a feature or report a bug?</dt>
+        <dd>A: Feature requests and bug reports are welcome! Email <a href="mailto:admin@yacchi.com">admin@yacchi.com</a> with details.</dd>
+      </dl>
+    </div>
+
+    <div class="card">
+      <h2>App Details</h2>
+      <p><strong>App name:</strong> My App</p>
+      <p><strong>Latest version:</strong> 1.0.0</p>
+      <p><strong>App Store page:</strong> <a href="#" target="_blank" rel="noopener noreferrer">(put App Store link here)</a></p>
+    </div>
+
+    <div class="card">
+      <h2>Privacy & Legal</h2>
+      <p>We do not collect or transmit personal data to external servers unless you explicitly enable sync. For more details see our <a href="/privacy.html">privacy policy</a>.</p>
+    </div>
+
+    <footer>
+      &copy; <span id="year"></span> Yacchi — Support: <a href="mailto:admin@yacchi.com">admin@yacchi.com</a>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
 </html>
