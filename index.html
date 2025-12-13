@@ -1,82 +1,159 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>App Support — Yacchi</title>
-  <style>
-    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; padding:0; background:#f7f7fb; color:#111; }
-    header { background: linear-gradient(90deg,#3b82f6,#6366f1); color:#fff; padding:28px 18px; text-align:center; }
-    .container { max-width:920px; margin:28px auto; padding:0 18px; }
-    .card { background:#fff; border-radius:12px; box-shadow:0 6px 22px rgba(16,24,40,0.06); padding:20px; margin-bottom:18px; }
-    h1 { margin:0 0 6px 0; font-size:1.6rem; }
-    p.lead { margin:0; opacity:0.95; }
-    a.button { display:inline-block; margin-top:10px; padding:10px 14px; border-radius:10px; text-decoration:none; background:#111827; color:#fff; }
-    dl { margin:0; }
-    dt { font-weight:700; margin-top:14px; }
-    dd { margin:6px 0 0 0; color:#374151; }
-    footer { text-align:center; font-size:0.9rem; color:#6b7280; margin:28px 0 60px; }
-    @media (max-width:520px){ header{padding:20px} .container{margin:18px auto} h1{font-size:1.25rem} }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>yacchi - simplicity first</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #fafafa;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 0 2rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 300;
+            letter-spacing: -1px;
+        }
+
+        section {
+            margin: 3rem 0;
+            padding: 2rem 0;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+
+        .apps-link {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: #1a1a1a;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background 0.2s;
+            margin: 1rem 0;
+        }
+
+        .apps-link:hover {
+            background: #333;
+        }
+
+        .updates {
+            list-style: none;
+        }
+
+        .updates li {
+            padding: 1rem 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .updates li:last-child {
+            border-bottom: none;
+        }
+
+        .update-date {
+            font-size: 0.9rem;
+            color: #999;
+            margin-bottom: 0.25rem;
+        }
+
+        .update-text {
+            color: #333;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 0;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #1a1a1a;
+            text-decoration: none;
+            border-bottom: 1px solid #ccc;
+        }
+
+        footer a:hover {
+            border-bottom-color: #1a1a1a;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .container {
+                padding: 1rem;
+            }
+
+            header {
+                padding: 2rem 0 1rem;
+            }
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <h1>Support for My App</h1>
-    <p class="lead">Need help? You're in the right place.</p>
-  </header>
+    <div class="container">
+        <header>
+            <h1>yacchi</h1>
+        </header>
 
-  <div class="container">
-    <div class="card">
-      <h2>Contact</h2>
-      <p>If you need help, please email us at <a href="mailto:admin@yacchi.com">admin@yacchi.com</a>. We aim to respond within a few business days.</p>
-      <a class="button" href="mailto:admin@yacchi.com">Email support</a>
+        <section>
+            <h2>My Philosophy</h2>
+            <p>I believe in keeping things simple. No unnecessary complexity, no bloat, just tools that work the way they should. Clean, efficient, and straightforward.</p>
+            <p style="margin-top: 1rem;">I value privacy. I don't sell data to any corporation.</p>
+        </section>
+
+        <section>
+            <h2>Apps</h2>
+            <p>Discover my collection of simple, focused applications.</p>
+            <a href="https://apps.yacchi.com" class="apps-link">View All Apps</a>
+        </section>
+
+        <section>
+            <h2>Latest Updates</h2>
+            <ul class="updates">
+                <li>
+                    <div class="update-date">November 27, 2025</div>
+                    <div class="update-text">MusicMap 1.0.1 for iOS released</div>
+                </li>
+                <li>
+                    <div class="update-date">November 24, 2025</div>
+                    <div class="update-text">Launched MusicMap by Yacchi for iOS</div>
+                </li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>Get in touch: <a href="mailto:admin@yacchi.com">admin@yacchi.com</a></p>
+            <p style="margin-top: 2rem; color: #999;">© 2024 yacchi.com</p>
+        </footer>
     </div>
-
-    <div class="card">
-      <h2>Frequently Asked Questions</h2>
-      <dl>
-        <dt>Q: Where can I find the privacy policy?</dt>
-        <dd>A: Our privacy policy is available <a href="/privacy.html">here</a>. (Or put your full URL.)</dd>
-
-        <dt>Q: The app crashes or won’t open — what should I do?</dt>
-        <dd>A:
-          <ol>
-            <li>Make sure you are running the latest version from the App Store.</li>
-            <li>Restart the device and try again.</li>
-            <li>If problem persists, email us at <a href="mailto:admin@yacchi.com">admin@yacchi.com</a> with:
-              <ul>
-                <li>App version (Settings → About or App Store page)</li>
-                <li>iOS version (Settings → General → About)</li>
-                <li>Steps to reproduce and any screenshots</li>
-              </ul>
-            </li>
-          </ol>
-        </dd>
-
-        <dt>Q: How do I request a feature or report a bug?</dt>
-        <dd>A: Feature requests and bug reports are welcome! Email <a href="mailto:admin@yacchi.com">admin@yacchi.com</a> with details.</dd>
-      </dl>
-    </div>
-
-    <div class="card">
-      <h2>App Details</h2>
-      <p><strong>App name:</strong> My App</p>
-      <p><strong>Latest version:</strong> 1.0.0</p>
-      <p><strong>App Store page:</strong> <a href="#" target="_blank" rel="noopener noreferrer">(put App Store link here)</a></p>
-    </div>
-
-    <div class="card">
-      <h2>Privacy & Legal</h2>
-      <p>We do not collect or transmit personal data to external servers unless you explicitly enable sync. For more details see our <a href="/privacy.html">privacy policy</a>.</p>
-    </div>
-
-    <footer>
-      &copy; <span id="year"></span> Yacchi — Support: <a href="mailto:admin@yacchi.com">admin@yacchi.com</a>
-    </footer>
-  </div>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
